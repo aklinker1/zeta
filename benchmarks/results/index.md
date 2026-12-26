@@ -1,12 +1,27 @@
 ---
-date: 2026-09-06T17:56:54.313Z
-platform: darwin
-arch: arm64
+date: 2026-12-26T14:34:13.997Z
+platform: linux
+arch: x64
 cpu:
-  - model: Apple M1 Pro
-    cores: 8
-    speed: 2.4 GHz
-memory: 17.179869184 GB
+  - model: Intel(R) Core(TM) i7-8700K CPU @ 3.70GHz
+    cores: 7
+    speed: 0.8 GHz
+  - model: Intel(R) Core(TM) i7-8700K CPU @ 3.70GHz
+    cores: 1
+    speed: 4.526 GHz
+  - model: Intel(R) Core(TM) i7-8700K CPU @ 3.70GHz
+    cores: 1
+    speed: 4.484 GHz
+  - model: Intel(R) Core(TM) i7-8700K CPU @ 3.70GHz
+    cores: 1
+    speed: 4.539 GHz
+  - model: Intel(R) Core(TM) i7-8700K CPU @ 3.70GHz
+    cores: 1
+    speed: 4.5 GHz
+  - model: Intel(R) Core(TM) i7-8700K CPU @ 3.70GHz
+    cores: 1
+    speed: 4.683 GHz
+memory: 67.358896128 GB
 ---
 
 # Benchmarks
